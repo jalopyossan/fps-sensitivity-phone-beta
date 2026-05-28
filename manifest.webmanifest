@@ -1,0 +1,23 @@
+{
+  "name": "FPS感度ツール スマホ版 UI最適化 v15",
+  "short_name": "感度スマホv15",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "description": "かんたん設定はおすすめ感度をすぐ確認、詳細設定は基準スコープを1つ選んで表示値から微調整する方式。DMR/SRは倍率選択に対応したPUBG Mobile向け参考感度ツール。"
+}
